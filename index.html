@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="midnight">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0a14" id="meta-theme">
+  <title>Loup Garo — تحميل تطبيق الأندرويد</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#" class="brand">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none">
+            <path d="M40.5 10.2A22 22 0 1 0 53.8 43 18 18 0 0 1 40.5 10.2Z" fill="currentColor"/>
+            <circle cx="46" cy="18" r="2.5" fill="currentColor" opacity=".8"/>
+            <circle cx="52" cy="27" r="1.6" fill="currentColor" opacity=".6"/>
+          </svg>
+        </span>
+        <span class="brand-name">Loup Garo</span>
+      </a>
+
+      <div class="topbar-actions">
+        <div class="theme-dots" role="group" aria-label="Theme">
+          <button class="dot active" data-theme="midnight" title="Midnight" style="--c:#f0c35a"></button>
+          <button class="dot" data-theme="blood" title="Blood" style="--c:#d62839"></button>
+          <button class="dot" data-theme="forest" title="Forest" style="--c:#9be37a"></button>
+          <button class="dot" data-theme="ocean" title="Ocean" style="--c:#6fd3ff"></button>
+          <button class="dot" data-theme="dawn" title="Dawn" style="--c:#b7791f"></button>
+        </div>
+        <button id="lang-toggle" class="lang-btn" type="button">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-content">
+        <span class="badge" data-i18n="badge">الإصدار 1.0 • أندرويد 5.0+</span>
+        <h1 class="hero-title">Loup Garo</h1>
+        <p class="hero-sub" data-i18n="subtitle">
+          تطبيق توزيع أدوار لعبة المستذئب (Loup-Garou) بواجهة أنيقة، ستارة سحب تفاعلية، ويعمل بالكامل بدون إنترنت.
+        </p>
+
+        <div class="cta-row">
+          <a href="Loup-Garo.apk" download="Loup-Garo.apk" id="download-btn" class="btn-primary">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7 10 12 15 17 10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+            <span data-i18n="downloadBtn">تحميل APK الآن</span>
+          </a>
+          <a href="#install" class="btn-secondary" data-i18n="howToBtn">طريقة التثبيت</a>
+        </div>
+
+        <div class="meta-pills">
+          <span class="pill" data-i18n="metaSize">الحجم: ~35 KB</span>
+          <span class="pill" data-i18n="metaOffline">يعمل بدون إنترنت</span>
+          <span class="pill" data-i18n="metaFree">مجاني بالكامل</span>
+        </div>
+      </div>
+
+      <div class="hero-preview">
+        <div class="phone-frame">
+          <div class="phone-notch"></div>
+          <div class="phone-screen">
+            <div class="mock-header">
+              <div class="mock-moon">☾</div>
+              <div class="mock-title">Loup Garo</div>
+              <div class="mock-badge" data-i18n="mockTotal">8 لاعبين</div>
+            </div>
+            <div class="mock-curtain" id="mock-curtain">
+              <span class="curtain-arrow">▲</span>
+              <strong data-i18n="mockSwipe">اسحب للأعلى لكشف دورك</strong>
+              <small data-i18n="mockTap">اضغط للتجربة</small>
+            </div>
+            <div class="mock-role">
+              <span data-i18n="mockRoleLbl">دورك هو</span>
+              <strong data-i18n="mockRoleName">المستذئب</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features container">
+      <h2 class="section-title" data-i18n="featuresTitle">مميزات التطبيق</h2>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-icon">🎭</div>
+          <h3 data-i18n="f1Title">ستارة كشف الأدوار</h3>
+          <p data-i18n="f1Desc">اسحب الستارة للأعلى ليرى كل لاعب دوره بسرية تامة قبل تمرير الهاتف للاعب التالي.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">🎨</div>
+          <h3 data-i18n="f2Title">5 ثيمات لونية</h3>
+          <p data-i18n="f2Desc">اختر بين الليل، الدموي، الغابة، المحيط، أو الفجر بما يناسب أجواء جلستكم.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">⚡</div>
+          <h3 data-i18n="f3Title">خفيف وبدون إنترنت</h3>
+          <p data-i18n="f3Desc">حجم صغير جداً (~35 KB) ولا يحتاج أي اتصال بالإنترنت أو أذونات معقدة.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="install" class="install container">
+      <h2 class="section-title" data-i18n="installTitle">خطوات تثبيت ملف APK</h2>
+      <div class="steps">
+        <div class="step">
+          <span class="step-num">1</span>
+          <div>
+            <h3 data-i18n="s1Title">حمّل الملف</h3>
+            <p data-i18n="s1Desc">اضغط على زر "تحميل APK الآن" لحفظ ملف Loup-Garo.apk على هاتفك.</p>
+          </div>
+        </div>
+        <div class="step">
+          <span class="step-num">2</span>
+          <div>
+            <h3 data-i18n="s2Title">اسمح بالتثبيت من مصادر غير معروفة</h3>
+            <p data-i18n="s2Desc">عند فتح الملف، وافق على خيار السماح بالتثبيت من المتصفح أو مدير الملفات.</p>
+          </div>
+        </div>
+        <div class="step">
+          <span class="step-num">3</span>
+          <div>
+            <h3 data-i18n="s3Title">ثبّت وابدأ اللعب</h3>
+            <p data-i18n="s3Desc">اضغط "تثبيت" (Install)، ثم افتح تطبيق Loup Garo وأضف أدوار لعبتك!</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>Loup Garo • com.loupgaro.app • v1.0</p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
